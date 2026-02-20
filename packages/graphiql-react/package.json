@@ -54,7 +54,7 @@
     "framer-motion": "^12",
     "get-value": "^3.0.1",
     "graphql-language-service": "^5.3.1",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "react-compiler-runtime": "19.1.0-rc.1",
     "set-value": "^4.1.0",
     "zustand": "^5"
@@ -71,7 +71,7 @@
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "typescript": "^4.6.3",
-    "vite": "^6.3.4",
+    "vite": "^6.4.1",
     "vite-plugin-dts": "^4.5.3",
     "vite-plugin-svgr": "^4.3.0"
   }
